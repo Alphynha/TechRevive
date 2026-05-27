@@ -1,0 +1,192 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* ── RESET ── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+/* ── VARIABLES ── */
+:root {
+  --accent:        #00C78C;
+  --accent-dim:    rgba(0,199,140,0.12);
+  --accent-hover:  #00b07a;
+  --dark:          #111827;
+  --dark-alt:      #0d1117;
+  --light-bg:      #f4f5f7;
+  --card-bg:       #ffffff;
+  --card-border:   #e2e5ea;
+  --text-dark:     #1a1f2e;
+  --text-secondary:#5a6378;
+  --text-muted:    #b0b8c8;
+  --font:          'Inter', sans-serif;
+}
+
+/* ── BASE ── */
+body {
+  font-family: var(--font);
+  background: var(--light-bg);
+  color: var(--text-dark);
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── HEADER ── */
+.header {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  background: #0d1117;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.5rem 2.5rem;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: -0.01em;
+}
+
+.logo-icon {
+  width: 28px; height: 28px;
+  background: var(--accent);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.logo-icon svg { width: 15px; height: 15px; }
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.nav li {
+  list-style: none;
+  display: flex;
+}
+
+.nav a {
+  text-decoration: none;
+  color: rgba(255,255,255,0.72);
+  font-size: 16px;
+  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: 8px;
+  transition: color 0.15s, background 0.15s;
+  white-space: nowrap;
+  line-height: 1;
+}
+
+.nav a:hover {
+  color: #fff;
+  background: rgba(255,255,255,0.08);
+}
+
+.nav a.active,
+.nav a[aria-current="page"] {
+  background: var(--accent);
+  color: #000 !important;
+  font-weight: 700;
+  border-radius: 8px;
+}
+
+/* ── PAGE BASE ── */
+.page { padding-top: 60px; }
+
+.section-wrap {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* ── PAGE TITLE (sub-pages) ── */
+.page-title {
+  text-align: center;
+  padding: 2.75rem 2rem 2rem;
+  background: var(--light-bg);
+}
+
+.page-title h1 {
+  font-size: 1.6rem;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  margin-bottom: 0.6rem;
+  color: var(--text-dark);
+}
+
+.page-title p {
+  font-size: 0.91rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+/* ── BASE CARD ── */
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 10px;
+}
+
+/* ── BADGES ── */
+.badge-easy {
+  background: rgba(0,199,140,0.12);
+  color: #00835e;
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 0.2rem 0.6rem;
+  border-radius: 50px;
+}
+
+.badge-inter {
+  background: rgba(245,158,11,0.12);
+  color: #b45309;
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 0.2rem 0.6rem;
+  border-radius: 50px;
+}
+
+/* ── FOOTER ── */
+.footer {
+  background: var(--dark-alt);
+  border-top: 1px solid rgba(255,255,255,0.05);
+  padding: 1.75rem 2rem;
+  text-align: center;
+}
+
+.footer p {
+  font-size: 0.83rem;
+  color: rgba(255,255,255,0.45);
+  line-height: 1.85;
+}
+
+.footer strong {
+  color: rgba(255,255,255,0.8);
+  font-weight: 600;
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 720px) {
+  .header { padding: 0 1.25rem; }
+  .nav a { padding: 0.35rem 0.6rem; font-size: 0.8rem; }
+}
+
+@media (max-width: 480px) {
+  .logo span.logo-text { display: none; }
+}

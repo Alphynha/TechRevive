@@ -1,0 +1,159 @@
+/* ── TIPS GRID ── */
+.tips-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.tip-card { padding: 1.5rem 1.6rem; }
+
+.tip-header {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 1.1rem;
+}
+
+.tip-icon {
+  width: 32px; height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.tip-icon.green { background: rgba(0,199,140,0.15); }
+.tip-icon.amber { background: rgba(245,158,11,0.15); }
+.tip-icon svg { width: 16px; height: 16px; }
+
+.tip-header h2 { font-size: 0.97rem; font-weight: 700; }
+
+/* List items */
+.tip-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  list-style: none;
+}
+
+.tip-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.tip-item-icon { flex-shrink: 0; margin-top: 1px; }
+
+/* ── PRICE TABLE ── */
+.price-card { padding: 1.6rem; margin-bottom: 1.5rem; }
+
+.price-header {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 1.25rem;
+}
+
+.price-header svg {
+  width: 20px; height: 20px;
+  stroke: var(--accent);
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.price-header h2 { font-size: 0.97rem; font-weight: 700; }
+
+table { width: 100%; border-collapse: collapse; }
+
+thead th {
+  text-align: left;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  padding: 0.6rem 0.75rem;
+  border-bottom: 1px solid var(--card-border);
+}
+
+tbody td {
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+  padding: 0.75rem;
+  border-bottom: 1px solid var(--card-border);
+}
+
+tbody tr:last-child td { border-bottom: none; }
+
+.economy-badge {
+  display: inline-block;
+  background: rgba(0,199,140,0.12);
+  color: #00835e;
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 0.18rem 0.55rem;
+  border-radius: 50px;
+}
+
+.table-note {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-top: 1rem;
+}
+
+/* ── WHERE TO BUY ── */
+.where-card { padding: 1.6rem; margin-bottom: 3.5rem; }
+
+.where-header {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 1.4rem;
+}
+
+.where-header svg {
+  width: 20px; height: 20px;
+  stroke: var(--accent);
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.where-header h2 { font-size: 0.97rem; font-weight: 700; }
+
+.market-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: var(--card-border);
+  border: 1px solid var(--card-border);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.market-item {
+  background: var(--card-bg);
+  padding: 1.25rem 1.3rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.market-item h3 { font-size: 0.9rem; font-weight: 700; margin-bottom: 0.35rem; }
+.market-item p { font-size: 0.8rem; color: var(--text-secondary); line-height: 1.55; margin-bottom: 0.5rem; }
+.market-tip {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-top: auto;
+  padding-top: 0.35rem;
+}
+.market-tip strong { color: var(--accent); font-weight: 600; }
+
+@media (max-width: 680px) {
+  .tips-grid, .market-grid { grid-template-columns: 1fr; }
+}

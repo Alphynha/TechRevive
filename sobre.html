@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sobre — TechRevive</title>
+  <meta name="description" content="Nossa missão é democratizar o acesso ao conhecimento técnico e promover a sustentabilidade digital através da educação." />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/sobre.css" />
+</head>
+<body>
+
+<header class="header">
+  <a href="index.html" class="logo" aria-label="TechRevive — Página inicial">
+    <div class="logo-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>
+      </svg>
+    </div>
+    TechRevive
+  </a>
+  <nav aria-label="Navegação principal">
+    <ul class="nav">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="componentes.html">Componentes</a></li>
+      <li><a href="tutoriais.html">Tutoriais</a></li>
+      <li><a href="comprar-vender.html">Comprar/Vender</a></li>
+      <li><a href="sobre.html" aria-current="page">Sobre</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="page">
+
+  <div class="page-title">
+    <h1>Sobre o Projeto TechRevive</h1>
+    <p>Nossa missão é democratizar o acesso ao conhecimento técnico e promover a sustentabilidade digital através da educação.</p>
+  </div>
+
+  <div class="section-wrap">
+
+    <section aria-label="Missão, equipe e visão" class="mission-grid">
+      <article class="mission-card" id="card-missao">
+        <div class="mission-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+        </div>
+        <h2>Nossa Missão</h2>
+        <p>Reduzir o descarte prematuro de eletrônicos através do conhecimento sobre manutenção e upgrades acessíveis.</p>
+      </article>
+
+      <article class="mission-card" id="card-quem">
+        <div class="mission-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <h2>Quem Somos</h2>
+        <p>Grupo de estudantes e entusiastas de tecnologia dedicados a promover práticas sustentáveis no universo da informática.</p>
+      </article>
+
+      <article class="mission-card" id="card-visao">
+        <div class="mission-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><line x1="9" y1="18" x2="15" y2="18"/><line x1="10" y1="22" x2="14" y2="22"/><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"/></svg>
+        </div>
+        <h2>Nossa Visão</h2>
+        <p>Um futuro onde cada pessoa tenha as ferramentas e conhecimento para estender a vida útil de seus dispositivos.</p>
+      </article>
+    </section>
+
+    <section class="stats-card" aria-labelledby="stats-titulo">
+      <h2 id="stats-titulo">Impacto do Lixo Eletrônico</h2>
+      <dl class="stats-grid">
+        <div>
+          <dt class="stat-num">50M+</dt>
+          <dd class="stat-label">Toneladas de e-lixo por ano globalmente</dd>
+        </div>
+        <div>
+          <dt class="stat-num">2-5%</dt>
+          <dd class="stat-label">Taxa de reciclagem adequada no Brasil</dd>
+        </div>
+        <div>
+          <dt class="stat-num">70%</dt>
+          <dd class="stat-label">Dos metais pesados em aterros vêm de eletrônicos</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="form-card" aria-labelledby="form-titulo">
+      <div class="form-header">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+        <h2 id="form-titulo">Formulário de Suporte Técnico</h2>
+      </div>
+      <p class="form-subtitle">Precisa de ajuda com algum upgrade ou manutenção? Preencha o formulário abaixo e nossa equipe entrará em contato.</p>
+
+      <form id="support-form" onsubmit="handleSubmit(event)" novalidate>
+        <div class="form-group">
+          <label for="nome">Nome Completo</label>
+          <input type="text" id="nome" name="nome" placeholder="Seu nome" autocomplete="name" required />
+        </div>
+        <div class="form-group">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" placeholder="seu@email.com" autocomplete="email" required />
+        </div>
+        <div class="form-group">
+          <label for="dispositivo">Modelo do Dispositivo</label>
+          <input type="text" id="dispositivo" name="dispositivo" placeholder="Ex: Dell Inspiron 15 3000" />
+        </div>
+        <div class="form-group">
+          <label for="descricao">Descreva Seu Problema ou Dúvida</label>
+          <textarea id="descricao" name="descricao" placeholder="Descreva com detalhes o que precisa..." required></textarea>
+        </div>
+        <button type="submit" class="btn-submit" id="btn-submit">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>
+          </svg>
+          Enviar Solicitação
+        </button>
+        <p class="form-note">Tempo médio de resposta: 24-48 horas úteis. Este é um serviço educacional simulado.</p>
+      </form>
+    </section>
+
+    <p class="about-text">
+      O TechRevive nasceu como um projeto acadêmico sobre sustentabilidade e evoluiu para uma iniciativa de educação digital gratuita. Acreditamos que o conhecimento técnico deve ser acessível a todos.
+    </p>
+
+  </div>
+
+</main>
+
+<footer class="footer">
+  <p><strong>TechRevive - Sustentabilidade Digital</strong></p>
+  <p>Não descarte. Evolua. © <time datetime="2026">2026</time></p>
+</footer>
+
+<script>
+function handleSubmit(e) {
+  e.preventDefault();
+  const btn = document.getElementById('btn-submit');
+  btn.textContent = '✓ Solicitação enviada!';
+  btn.style.background = '#00a876';
+  btn.disabled = true;
+  setTimeout(() => {
+    btn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg> Enviar Solicitação';
+    btn.style.background = '';
+    btn.disabled = false;
+    document.getElementById('support-form').reset();
+  }, 3000);
+}
+</script>
+</body>
+</html>

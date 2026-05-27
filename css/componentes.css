@@ -1,0 +1,128 @@
+/* ── COMPONENT GRID ── */
+.components-section {
+  padding: 0 2rem 3rem;
+  background: var(--light-bg);
+}
+
+.components-grid {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+/* ── COMPONENT CARD ── */
+.comp-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.comp-img-wrap {
+  position: relative;
+  height: 200px;
+  overflow: hidden;
+  background: #c8cdd6;
+}
+
+.comp-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.comp-img-placeholder {
+  width: 100%; height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #c8cdd6;
+  color: #8a92a0;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.comp-badge {
+  position: absolute;
+  top: 12px; left: 12px;
+  width: 34px; height: 34px;
+  background: var(--accent);
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+
+.comp-badge svg {
+  width: 17px; height: 17px;
+  stroke: #000;
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.comp-body {
+  padding: 1.3rem 1.4rem 1.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.comp-body h2 {
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.comp-body p {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
+}
+
+.comp-specs {
+  background: #f7f8fa;
+  border: 1px solid #e4e7ed;
+  border-radius: 6px;
+  padding: 0.55rem 0.85rem;
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+/* ── COMPAT SECTION ── */
+.compat-section { padding: 0 2rem 4rem; }
+.compat-wrap { max-width: 1000px; margin: 0 auto; }
+
+.compat-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 10px;
+  padding: 2.25rem 2.5rem;
+  text-align: center;
+}
+
+.compat-card h2 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-bottom: 0.65rem;
+}
+
+.compat-card p {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  line-height: 1.75;
+  max-width: 580px;
+  margin: 0 auto;
+}
+
+@media (max-width: 680px) {
+  .components-grid { grid-template-columns: 1fr; }
+}
