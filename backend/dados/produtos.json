@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "usuario_id": 3,
+    "titulo": "Memória RAM DDR4 8GB 2666MHz",
+    "preco": 120.0,
+    "descricao": "Pente de RAM usado por cerca de 1 ano, funcionando perfeitamente. Retirado em um upgrade para 16GB. Sem defeitos, testado antes do anúncio.",
+    "imagem_url": "img/ram.jpg",
+    "tags_categoria": ["RAM"],
+    "data_anuncio": "2026-07-01",
+    "condicao": "Usado",
+    "local": "Recife, PE"
+  },
+  {
+    "id": 2,
+    "usuario_id": 5,
+    "titulo": "Memória RAM DDR3 4GB 1600MHz",
+    "preco": 55.0,
+    "descricao": "Ideal para dar sobrevida a notebooks mais antigos. Funcionando 100%. Aceito retirada para teste no local.",
+    "imagem_url": "img/ram.jpg",
+    "tags_categoria": ["RAM"],
+    "data_anuncio": "2026-06-24",
+    "condicao": "Usado",
+    "local": "Olinda, PE"
+  },
+  {
+    "id": 3,
+    "usuario_id": 3,
+    "titulo": "SSD SATA 240GB Kingston A400",
+    "preco": 135.0,
+    "descricao": "SSD com pouco uso, ótima saúde (98% pelo CrystalDiskInfo). Transforma o desempenho de qualquer notebook antigo. Acompanha caixa.",
+    "imagem_url": "img/ssd.jpg",
+    "tags_categoria": ["SSD"],
+    "data_anuncio": "2026-07-05",
+    "condicao": "Usado",
+    "local": "Recife, PE"
+  },
+  {
+    "id": 4,
+    "usuario_id": 8,
+    "titulo": "SSD SATA 480GB Novo (lacrado)",
+    "preco": 210.0,
+    "descricao": "Produto novo, lacrado, com nota fiscal e garantia do fabricante. Comprei e não usei. Entrego pessoalmente ou envio.",
+    "imagem_url": "img/ssd.jpg",
+    "tags_categoria": ["SSD"],
+    "data_anuncio": "2026-07-06",
+    "condicao": "Novo",
+    "local": "Jaboatão, PE"
+  },
+  {
+    "id": 5,
+    "usuario_id": 2,
+    "titulo": "HD Notebook 1TB Seagate 5400rpm",
+    "preco": 90.0,
+    "descricao": "HD de 2.5\" para notebook, bom para armazenamento em massa (fotos, backups). Funcionando sem bad blocks. Testado.",
+    "imagem_url": "img/ssd.jpg",
+    "tags_categoria": ["HD"],
+    "data_anuncio": "2026-06-18",
+    "condicao": "Usado",
+    "local": "Caruaru, PE"
+  },
+  {
+    "id": 6,
+    "usuario_id": 5,
+    "titulo": "Processador Intel Core i5-8400",
+    "preco": 380.0,
+    "descricao": "6 núcleos, ótimo para uso geral e jogos leves. Nunca fez overclock, sempre com cooler adequado. Acompanha o cooler original.",
+    "imagem_url": "img/cpu.jpg",
+    "tags_categoria": ["Processador"],
+    "data_anuncio": "2026-07-03",
+    "condicao": "Usado",
+    "local": "Recife, PE"
+  },
+  {
+    "id": 7,
+    "usuario_id": 8,
+    "titulo": "Processador AMD Ryzen 5 3600",
+    "preco": 420.0,
+    "descricao": "Excelente custo-benefício, 6 núcleos e 12 threads. Usado em setup de estudos, sem defeitos. Aceito proposta.",
+    "imagem_url": "img/cpu.jpg",
+    "tags_categoria": ["Processador"],
+    "data_anuncio": "2026-06-29",
+    "condicao": "Usado",
+    "local": "Recife, PE"
+  },
+  {
+    "id": 8,
+    "usuario_id": 2,
+    "titulo": "Notebook Dell Inspiron i5 8GB + SSD",
+    "preco": 1450.0,
+    "descricao": "Notebook revisado: já com SSD e 8GB de RAM. Bateria em bom estado, tela sem riscos. Ideal para estudos e trabalho. Vídeo de funcionamento sob solicitação.",
+    "imagem_url": "img/notebook-internals.png",
+    "tags_categoria": ["Notebook"],
+    "data_anuncio": "2026-07-04",
+    "condicao": "Usado",
+    "local": "Recife, PE"
+  },
+  {
+    "id": 9,
+    "usuario_id": 3,
+    "titulo": "Cooler / Ventoinha para Notebook 12V",
+    "preco": 45.0,
+    "descricao": "Ventoinha de reposição nova para manutenção. Resolve superaquecimento e desligamentos. Compatível com vários modelos.",
+    "imagem_url": "img/cooling.jpg",
+    "tags_categoria": ["Cooler"],
+    "data_anuncio": "2026-06-30",
+    "condicao": "Novo",
+    "local": "Olinda, PE"
+  }
+]

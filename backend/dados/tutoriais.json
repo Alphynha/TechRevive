@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "titulo": "Limpeza Interna do Notebook",
+    "nivel": "Fácil",
+    "tempo": "30-45 min",
+    "imagem_url": "img/tut-limpeza.jpg",
+    "resumo": "Remova poeira das ventoinhas e dissipadores para baixar a temperatura e reduzir travamentos.",
+    "video_url": "https://www.youtube.com/embed/Lh8X8vj39CE",
+    "descricao": "Com o tempo, poeira se acumula nas ventoinhas e no dissipador, fazendo o notebook esquentar, ficar barulhento e até desligar sozinho. Uma limpeza interna periódica devolve o desempenho térmico e prolonga a vida do aparelho.",
+    "passos": [
+      "Desligue e desconecte a bateria",
+      "Remova a tampa traseira com cuidado",
+      "Use ar comprimido ou pincel macio para remover poeira",
+      "Limpe as ventoinhas com cotonete levemente úmido",
+      "Remonte tudo e teste"
+    ],
+    "ferramentas": ["Kit de chaves Phillips", "Ar comprimido", "Pincel antiestático", "Pulseira antiestática"],
+    "componente_id": null
+  },
+  {
+    "id": 2,
+    "titulo": "Trocar HD por SSD",
+    "nivel": "Intermediário",
+    "tempo": "60 min",
+    "imagem_url": "img/tut-ssd.jpg",
+    "resumo": "Migre o sistema para um SSD e ganhe uma enorme velocidade de boot e resposta no dia a dia.",
+    "video_url": "https://www.youtube.com/embed/saHCvBHjej8",
+    "descricao": "Trocar o HD mecânico por um SSD é o upgrade que mais transforma a experiência de um notebook antigo: o sistema inicia em segundos e os programas abrem quase instantaneamente. Faça o clone do disco para não perder nada.",
+    "passos": [
+      "Faça backup completo dos seus dados",
+      "Clone o HD para o SSD usando software gratuito (Macrium Reflect, Clonezilla)",
+      "Desligue e remova a bateria",
+      "Localize o compartimento do HD (geralmente com ícone)",
+      "Substitua o HD pelo SSD, mantendo os parafusos seguros",
+      "Ligue e verifique se o sistema inicializa corretamente"
+    ],
+    "ferramentas": ["Kit de chaves Phillips", "Case USB para clonagem", "Pulseira antiestática"],
+    "componente_id": 2
+  },
+  {
+    "id": 3,
+    "titulo": "Adicionar ou Trocar Memória RAM",
+    "nivel": "Fácil",
+    "tempo": "15-20 min",
+    "imagem_url": "img/tut-ram.jpg",
+    "resumo": "Mais RAM significa mais abas e programas abertos sem travar. Um dos upgrades mais simples de fazer.",
+    "video_url": "https://www.youtube.com/embed/7425mIReX2M",
+    "descricao": "Se o notebook trava com muitas abas ou programas abertos, adicionar memória RAM costuma resolver. Antes de comprar, confira o tipo compatível (DDR3, DDR4 ou DDR5) e a frequência suportada pela placa.",
+    "passos": [
+      "Verifique qual tipo de RAM seu notebook aceita (DDR3/DDR4/DDR5)",
+      "Desligue e remova a bateria",
+      "Abra o compartimento de memória",
+      "Pressione as travas laterais do pente de RAM",
+      "Insira o novo pente em ângulo de 45° até encaixar",
+      "Pressione até as travas travarem automaticamente",
+      "Ligue e verifique no sistema se a RAM foi reconhecida"
+    ],
+    "ferramentas": ["Kit de chaves Phillips", "Pulseira antiestática"],
+    "componente_id": 3
+  },
+  {
+    "id": 4,
+    "titulo": "Aplicar Pasta Térmica",
+    "nivel": "Intermediário",
+    "tempo": "40 min",
+    "imagem_url": "img/cooling.jpg",
+    "resumo": "Renove a pasta térmica do processador para reduzir a temperatura e evitar o throttling.",
+    "video_url": "https://www.youtube.com/embed/syh6IinV8PA",
+    "descricao": "A pasta térmica entre o processador e o dissipador resseca com o tempo, piorando a transferência de calor. Trocá-la derruba a temperatura em picos de uso e evita que o notebook reduza o desempenho (throttling) para se proteger.",
+    "passos": [
+      "Desligue, remova a bateria e abra o notebook",
+      "Remova o conjunto do dissipador desparafusando em cruz",
+      "Limpe a pasta antiga do processador com álcool isopropílico",
+      "Aplique uma pequena quantidade de pasta nova no centro do chip",
+      "Reinstale o dissipador apertando os parafusos em cruz, aos poucos",
+      "Ligue e monitore a temperatura por um programa de diagnóstico"
+    ],
+    "ferramentas": ["Kit de chaves Phillips", "Pasta térmica", "Álcool isopropílico", "Pulseira antiestática"],
+    "componente_id": 1
+  },
+  {
+    "id": 5,
+    "titulo": "Trocar a Bateria",
+    "nivel": "Fácil",
+    "tempo": "20 min",
+    "imagem_url": "img/notebook-internals.png",
+    "resumo": "Recupere a autonomia do notebook substituindo a bateria viciada por uma nova.",
+    "video_url": "https://www.youtube.com/embed/ZzdURHX0awU",
+    "descricao": "Baterias perdem capacidade com os ciclos de carga e, depois de alguns anos, mal seguram carga fora da tomada. Trocar por uma bateria nova e compatível devolve horas de autonomia e é um dos reparos mais seguros de fazer em casa.",
+    "passos": [
+      "Descubra o modelo exato da bateria (etiqueta ou manual)",
+      "Compre uma bateria compatível de boa procedência",
+      "Desligue o notebook completamente",
+      "Solte as travas (bateria externa) ou desparafuse a tampa (bateria interna)",
+      "Desconecte o conector da bateria antiga e remova-a",
+      "Encaixe a nova, reconecte e faça um ciclo completo de carga"
+    ],
+    "ferramentas": ["Kit de chaves Phillips", "Pulseira antiestática"],
+    "componente_id": null
+  },
+  {
+    "id": 6,
+    "titulo": "Substituir o Teclado",
+    "nivel": "Intermediário",
+    "tempo": "30 min",
+    "imagem_url": "img/notebook-internals.png",
+    "resumo": "Teclas falhando, quebradas ou com líquido derramado? Troque o teclado inteiro e volte a digitar bem.",
+    "video_url": "https://www.youtube.com/embed/Lh8X8vj39CE",
+    "descricao": "Teclas que não respondem, líquido derramado ou teclas quebradas costumam justificar a troca do teclado completo — geralmente uma peça barata e específica do modelo. Em muitos notebooks o teclado sai por cima, sem precisar abrir o aparelho todo.",
+    "passos": [
+      "Descubra o part number do teclado do seu modelo",
+      "Desligue e remova a bateria",
+      "Solte as travas ou parafusos que prendem o teclado",
+      "Desconecte o cabo flat com cuidado",
+      "Conecte o novo teclado no conector flat",
+      "Encaixe e teste todas as teclas"
+    ],
+    "ferramentas": ["Espátula plástica", "Kit de chaves Phillips", "Pulseira antiestática"],
+    "componente_id": null
+  },
+  {
+    "id": 7,
+    "titulo": "Trocar a Tela (Display)",
+    "nivel": "Avançado",
+    "tempo": "50 min",
+    "imagem_url": "img/notebook-internals.png",
+    "resumo": "Tela trincada ou com manchas? Substitua o painel e recupere o notebook por uma fração do preço de um novo.",
+    "video_url": "https://www.youtube.com/embed/saHCvBHjej8",
+    "descricao": "Painéis de notebook são padronizados por tamanho e conector (eDP/LVDS). Com o modelo certo em mãos, a troca é mecânica: remover a moldura, soltar os parafusos do painel e reconectar o cabo de vídeo. Exige cuidado por ser uma peça frágil.",
+    "passos": [
+      "Anote o modelo exato do painel (etiqueta atrás da tela)",
+      "Compre um painel compatível (tamanho e conector)",
+      "Desligue e remova a bateria",
+      "Remova a moldura (bezel) da tela com espátula",
+      "Desparafuse o painel antigo e desconecte o cabo de vídeo",
+      "Conecte o novo painel, fixe e teste antes de fechar a moldura"
+    ],
+    "ferramentas": ["Espátula plástica", "Kit de chaves Phillips", "Fita de montagem", "Pulseira antiestática"],
+    "componente_id": null
+  },
+  {
+    "id": 8,
+    "titulo": "Instalar um SSD M.2 NVMe",
+    "nivel": "Intermediário",
+    "tempo": "25 min",
+    "imagem_url": "img/ssd.jpg",
+    "resumo": "Tem um slot M.2 livre? Adicione um SSD NVMe ultrarrápido sem abrir mão do disco atual.",
+    "video_url": "https://www.youtube.com/embed/7425mIReX2M",
+    "descricao": "Muitos notebooks têm um slot M.2 extra além do disco principal. Instalar um SSD NVMe ali dá um salto de velocidade e mais espaço, sem precisar clonar nada — ele vira um segundo volume.",
+    "passos": [
+      "Confirme se há slot M.2 livre e o tamanho suportado (2280, 2242)",
+      "Verifique se o slot é NVMe ou SATA M.2",
+      "Desligue e remova a bateria",
+      "Abra a tampa de manutenção",
+      "Encaixe o SSD no slot em ângulo e fixe com o parafuso",
+      "Ligue e inicialize/formate o novo disco no sistema"
+    ],
+    "ferramentas": ["Kit de chaves Phillips", "Pulseira antiestática"],
+    "componente_id": 2
+  },
+  {
+    "id": 9,
+    "titulo": "Substituir a Placa Wi-Fi",
+    "nivel": "Fácil",
+    "tempo": "20 min",
+    "imagem_url": "img/cpu.jpg",
+    "resumo": "Wi-Fi lento ou caindo? Trocar a placa por uma Wi-Fi 6 melhora alcance e velocidade por pouco dinheiro.",
+    "video_url": "https://www.youtube.com/embed/syh6IinV8PA",
+    "descricao": "A placa de rede sem fio dos notebooks costuma ser um módulo M.2 removível. Trocar por um modelo mais novo (Wi-Fi 5/6) melhora estabilidade e velocidade, e é um dos upgrades mais fáceis e baratos.",
+    "passos": [
+      "Verifique a compatibilidade (M.2 2230, chave A/E)",
+      "Desligue e remova a bateria",
+      "Abra a tampa de manutenção",
+      "Solte o parafuso e desconecte os dois cabos de antena",
+      "Encaixe a nova placa e reconecte as antenas (preto/branco)",
+      "Ligue e instale os drivers se necessário"
+    ],
+    "ferramentas": ["Kit de chaves Phillips", "Pinça", "Pulseira antiestática"],
+    "componente_id": null
+  },
+  {
+    "id": 10,
+    "titulo": "Substituir a Ventoinha (Cooler)",
+    "nivel": "Intermediário",
+    "tempo": "35 min",
+    "imagem_url": "img/cooling.jpg",
+    "resumo": "Ventoinha barulhenta ou parada? Troque o cooler e evite superaquecimento e travamentos.",
+    "video_url": "https://www.youtube.com/embed/ZzdURHX0awU",
+    "descricao": "Depois de anos, o rolamento da ventoinha desgasta: ela fica barulhenta, gira devagar ou para, e o notebook superaquece. Substituir o cooler (peça específica do modelo) devolve a refrigeração e o silêncio.",
+    "passos": [
+      "Identifique o modelo do cooler pelo part number",
+      "Desligue e remova a bateria",
+      "Abra o notebook e localize a ventoinha",
+      "Desconecte o conector da ventoinha da placa",
+      "Desparafuse e remova o cooler antigo",
+      "Instale o novo, reconecte e teste a rotação"
+    ],
+    "ferramentas": ["Kit de chaves Phillips", "Pasta térmica", "Pulseira antiestática"],
+    "componente_id": 1
+  }
+]

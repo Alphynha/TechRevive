@@ -1,5 +1,7 @@
 const sqlite3 = require('sqlite3').verbose();
-const db = new sqlite3.Database('./techrevive.db');
+const path = require('path');
+
+const db = new sqlite3.Database(path.join(__dirname, 'techrevive.db'));
 
 db.serialize(() => {
     db.run(`CREATE TABLE IF NOT EXISTS usuarios (
@@ -28,16 +30,27 @@ db.serialize(() => {
         passos TEXT,
         ferramentas TEXT,
         componente_id INTEGER,
-        FOREIGN KEY (componente_id) REFERENCES componetes(id)
+        FOREIGN KEY (componente_id) REFERENCES componentes(id)
         )`
     );
     db.run(`CREATE TABLE IF NOT EXISTS produtos (
         id INTEGER PRIMARY KEY AUTOINCREMENT,
-        nomeProduto TEXT,
+        titulo TEXT,
         descricao TEXT,
         preco REAL,
-        usuarioID INTEGER,
-        FOREIGN KEY (usuarioID) REFERENCES usuarios(id)
+        imagem_url TEXT,
+        tags_categoria TEXT,
+        usuario_id INTEGER,
+        FOREIGN KEY (usuario_id) REFERENCES usuarios(id)
+        )`
+    );
+    db.run(`CREATE TABLE IF NOT EXISTS contato (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        nome TEXT,
+        email TEXT,
+        dispositivo TEXT,
+        descricao TEXT,
+        data TEXT DEFAULT CURRENT_TIMESTAMP
         )`
     );
 });

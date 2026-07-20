@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "nome": "Placa-mãe (Motherboard)",
+    "descricao": "É a principal placa do notebook. Conecta todos os componentes e permite a comunicação entre processador, memória, armazenamento e demais dispositivos.",
+    "imagem_url": "img/notebook-internals.png",
+    "imagem_alt": "Placa-mãe de notebook",
+    "specs": [
+      { "titulo": "Componentes", "valor": "Chipset • Socket • Slots de RAM • BIOS" },
+      { "titulo": "Conectores", "valor": "SATA • M.2 • PCIe • USB" }
+    ]
+  },
+  {
+    "id": 2,
+    "nome": "HD (Hard Disk Drive)",
+    "descricao": "Dispositivo de armazenamento mecânico utilizado para guardar o sistema operacional, programas e arquivos. Oferece grande capacidade por um custo menor, porém com velocidade inferior ao SSD.",
+    "imagem_url": "img/ssd.jpg",
+    "imagem_alt": "Disco rígido (HD) de notebook",
+    "specs": [
+      { "titulo": "Capacidades", "valor": "500GB • 1TB • 2TB" },
+      { "titulo": "Velocidades", "valor": "5400 RPM • 7200 RPM" }
+    ]
+  },
+  {
+    "id": 3,
+    "nome": "SSD (Solid State Drive)",
+    "descricao": "Armazenamento ultrarrápido que substitui o HD tradicional. Reduz o tempo de boot de minutos para segundos.",
+    "imagem_url": "img/ssd.jpg",
+    "imagem_alt": "SSD NVMe Samsung instalado em placa-mãe",
+    "specs": [
+      { "titulo": "Capacidades", "valor": "120GB • 240GB • 480GB • 1TB" },
+      { "titulo": "Interfaces", "valor": "SATA • M.2 • NVMe" }
+    ]
+  },
+  {
+    "id": 4,
+    "nome": "Memória RAM",
+    "descricao": "Permite executar mais programas simultaneamente. 8GB é o mínimo recomendado atualmente para a maioria das tarefas.",
+    "imagem_url": "img/ram.jpg",
+    "imagem_alt": "Pentes de memória RAM HyperX e G.Skill sobre fundo branco",
+    "specs": [
+      { "titulo": "Tipos", "valor": "DDR3 • DDR4 • DDR5" },
+      { "titulo": "Capacidades", "valor": "4GB • 8GB • 16GB • 32GB" }
+    ]
+  },
+  {
+    "id": 5,
+    "nome": "Processador (CPU)",
+    "descricao": "O cérebro do computador. Difícil de trocar em notebooks, mas conhecer o seu modelo ajuda a entender limitações.",
+    "imagem_url": "img/cpu.jpg",
+    "imagem_alt": "Placa-mãe ASRock com socket de processador exposto",
+    "specs": [
+      { "titulo": "Fabricantes", "valor": "Intel • AMD" },
+      { "titulo": "Linhas", "valor": "Core i3 • i5 • i7 • i9 • Ryzen 3 • 5 • 7 • 9" }
+    ]
+  },
+  {
+    "id": 6,
+    "nome": "Sistema de Resfriamento",
+    "descricao": "Responsável por dissipar o calor gerado pelos componentes, mantendo o notebook em temperaturas seguras e evitando perda de desempenho.",
+    "imagem_url": "img/cooling.jpg",
+    "imagem_alt": "Ventoinha de notebook com acúmulo de poeira visível",
+    "specs": [
+      { "titulo": "Componentes", "valor": "Ventoinha • Dissipador • Heatpipe" },
+      { "titulo": "Manutenção", "valor": "Limpeza periódica • Troca da pasta térmica" }
+    ]
+  },
+  {
+    "id": 7,
+    "nome": "Placa de Vídeo (GPU)",
+    "descricao": "Responsável pelo processamento gráfico do notebook, acelerando jogos, edição de imagens, vídeos e aplicações que exigem alto desempenho visual.",
+    "imagem_url": "img/cpu.jpg",
+    "imagem_alt": "Chip gráfico (GPU) em uma placa-mãe de notebook",
+    "specs": [
+      { "titulo": "Tipos", "valor": "Integrada • Dedicada" },
+      { "titulo": "Fabricantes", "valor": "Intel • AMD • NVIDIA" }
+    ]
+  },
+  {
+    "id": 9,
+    "nome": "Fonte de Alimentação",
+    "descricao": "Fornece energia ao notebook e recarrega a bateria. Utilizar um carregador compatível é essencial para garantir o funcionamento seguro do equipamento.",
+    "imagem_url": "img/notebook-internals.png",
+    "imagem_alt": "Fonte de alimentação (carregador) de notebook",
+    "specs": [
+      { "titulo": "Potências", "valor": "45W • 65W • 90W • 120W" },
+      { "titulo": "Conectores", "valor": "DC Pino • USB-C Power Delivery" }
+    ]
+  }
+]
