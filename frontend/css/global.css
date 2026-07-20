@@ -1,9 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 
-/* ── RESET ── */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
-/* ── VARIABLES ── */
 :root {
   --accent:        #00C78C;
   --accent-dim:    rgba(0,199,140,0.12);
@@ -19,7 +17,6 @@
   --font:          'Inter', sans-serif;
 }
 
-/* ── BASE ── */
 body {
   font-family: var(--font);
   background: var(--light-bg);
@@ -28,7 +25,6 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-/* ── HEADER ── */
 .header {
   position: fixed;
   top: 0; left: 0; right: 0;
@@ -104,7 +100,50 @@ body {
   border-radius: 8px;
 }
 
-/* ── PAGE BASE ── */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.nav-auth {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.btn-auth {
+  font-family: var(--font);
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 1;
+  padding: 7px 14px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  text-decoration: none;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+
+.btn-auth.ghost {
+  color: rgba(255,255,255,0.82);
+  border-color: rgba(255,255,255,0.22);
+  background: transparent;
+}
+
+.btn-auth.ghost:hover {
+  color: #fff;
+  background: rgba(255,255,255,0.08);
+}
+
+.btn-auth.solid {
+  background: var(--accent);
+  color: #04231a;
+}
+
+.btn-auth.solid:hover { background: var(--accent-hover); }
+
 .page { padding-top: 60px; }
 
 .section-wrap {
@@ -113,7 +152,6 @@ body {
   padding: 0 2rem;
 }
 
-/* ── PAGE TITLE (sub-pages) ── */
 .page-title {
   text-align: center;
   padding: 2.75rem 2rem 2rem;
@@ -136,14 +174,12 @@ body {
   margin: 0 auto;
 }
 
-/* ── BASE CARD ── */
 .card {
   background: var(--card-bg);
   border: 1px solid var(--card-border);
   border-radius: 10px;
 }
 
-/* ── BADGES ── */
 .badge-easy {
   background: rgba(0,199,140,0.12);
   color: #00835e;
@@ -162,7 +198,6 @@ body {
   border-radius: 50px;
 }
 
-/* ── FOOTER ── */
 .footer {
   background: var(--dark-alt);
   border-top: 1px solid rgba(255,255,255,0.05);
@@ -181,10 +216,11 @@ body {
   font-weight: 600;
 }
 
-/* ── RESPONSIVE ── */
 @media (max-width: 720px) {
   .header { padding: 0 1.25rem; }
   .nav a { padding: 0.35rem 0.6rem; font-size: 0.8rem; }
+  .header-right { gap: 0.5rem; }
+  .btn-auth { padding: 6px 10px; font-size: 0.78rem; }
 }
 
 @media (max-width: 480px) {

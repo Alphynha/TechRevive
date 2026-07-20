@@ -10,26 +10,6 @@
 </head>
 <body>
 
-<header class="header">
-  <a href="index.html" class="logo" aria-label="TechRevive — Página inicial">
-    <div class="logo-icon" aria-hidden="true">
-      <svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-        <rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>
-      </svg>
-    </div>
-    TechRevive
-  </a>
-  <nav aria-label="Navegação principal">
-    <ul class="nav">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="componentes.html">Componentes</a></li>
-      <li><a href="tutoriais.html">Tutoriais</a></li>
-      <li><a href="comprar-vender.html">Comprar/Vender</a></li>
-      <li><a href="sobre.html" aria-current="page">Sobre</a></li>
-    </ul>
-  </nav>
-</header>
-
 <main class="page">
 
   <div class="page-title">
@@ -90,7 +70,7 @@
       </div>
       <p class="form-subtitle">Precisa de ajuda com algum upgrade ou manutenção? Preencha o formulário abaixo e nossa equipe entrará em contato.</p>
 
-      <form id="support-form" onsubmit="handleSubmit(event)" novalidate>
+      <form id="support-form" novalidate>
         <div class="form-group">
           <label for="nome">Nome Completo</label>
           <input type="text" id="nome" name="nome" placeholder="Seu nome" autocomplete="name" required />
@@ -125,25 +105,8 @@
 
 </main>
 
-<footer class="footer">
-  <p><strong>TechRevive - Sustentabilidade Digital</strong></p>
-  <p>Não descarte. Evolua. © <time datetime="2026">2026</time></p>
-</footer>
-
-<script>
-function handleSubmit(e) {
-  e.preventDefault();
-  const btn = document.getElementById('btn-submit');
-  btn.textContent = '✓ Solicitação enviada!';
-  btn.style.background = '#00a876';
-  btn.disabled = true;
-  setTimeout(() => {
-    btn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg> Enviar Solicitação';
-    btn.style.background = '';
-    btn.disabled = false;
-    document.getElementById('support-form').reset();
-  }, 3000);
-}
-</script>
+<script src="js/api.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/sobre.js"></script>
 </body>
 </html>

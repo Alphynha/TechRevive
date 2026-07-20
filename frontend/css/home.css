@@ -1,4 +1,3 @@
-/* ── HERO ── */
 .hero {
   padding-top: 60px;
   min-height: 450px;
@@ -63,7 +62,6 @@
   box-shadow: 0 6px 20px rgba(0,199,140,0.3);
 }
 
-/* ── BENEFIT CARDS ── */
 .cards-section {
   background: var(--light-bg);
   padding: 3.5rem 2rem;
@@ -117,7 +115,87 @@
   line-height: 1.65;
 }
 
-/* ── UPGRADE SECTION ── */
+.explore-section {
+  background: var(--light-bg);
+  padding: 0 2rem 3.5rem;
+}
+
+.explore-wrap { max-width: 960px; margin: 0 auto; }
+
+.explore-heading {
+  font-size: 1.1rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.explore-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+.explore-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 10px;
+  padding: 1.6rem;
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.15s, box-shadow 0.2s, border-color 0.2s;
+}
+
+.explore-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+  border-color: var(--accent);
+}
+
+.explore-icon {
+  width: 36px; height: 36px;
+  background: var(--accent-dim);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.explore-icon svg {
+  width: 18px; height: 18px;
+  stroke: var(--accent);
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.explore-card h3 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.explore-card p {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
+  flex-grow: 1;
+}
+
+.explore-count:not(:empty) {
+  margin-top: 1rem;
+  align-self: flex-start;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--accent);
+  background: var(--accent-dim);
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+}
+
 .upgrade-section {
   background: var(--light-bg);
   padding: 0 2rem 4rem;

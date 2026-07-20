@@ -1,23 +1,43 @@
-/* ── COMPONENT GRID ── */
 .components-section {
   padding: 0 2rem 3rem;
   background: var(--light-bg);
 }
 
 .components-grid {
-  max-width: 1000px;
+  max-width: 1200px;
   margin: 0 auto;
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 1.5rem;
 }
 
-/* ── COMPONENT CARD ── */
+.components-erro {
+  grid-column: 1 / -1;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  padding: 2rem 0;
+}
+
 .comp-card {
   background: var(--card-bg);
   border: 1px solid var(--card-border);
-  border-radius: 10px;
+  border-radius: 12px;
   overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+
+  display: flex;
+  flex-direction: column;
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+}
+
+.comp-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--accent);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
 }
 
 .comp-img-wrap {
@@ -35,7 +55,8 @@
 }
 
 .comp-img-placeholder {
-  width: 100%; height: 100%;
+  width: 100%;
+  height: 100%;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -47,29 +68,9 @@
   text-transform: uppercase;
 }
 
-.comp-badge {
-  position: absolute;
-  top: 12px; left: 12px;
-  width: 34px; height: 34px;
-  background: var(--accent);
-  border-radius: 7px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  z-index: 2;
-}
-
-.comp-badge svg {
-  width: 17px; height: 17px;
-  stroke: #000;
-  fill: none;
-  stroke-width: 2;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
 .comp-body {
   padding: 1.3rem 1.4rem 1.4rem;
+  flex: 1;
   display: flex;
   flex-direction: column;
   gap: 0.45rem;
@@ -87,19 +88,14 @@
   line-height: 1.65;
 }
 
-.comp-specs {
-  background: #f7f8fa;
-  border: 1px solid #e4e7ed;
-  border-radius: 6px;
-  padding: 0.55rem 0.85rem;
-  font-size: 0.78rem;
-  color: var(--text-secondary);
-  line-height: 1.5;
+.compat-section {
+  padding: 0 2rem 4rem;
 }
 
-/* ── COMPAT SECTION ── */
-.compat-section { padding: 0 2rem 4rem; }
-.compat-wrap { max-width: 1000px; margin: 0 auto; }
+.compat-wrap {
+  max-width: 1000px;
+  margin: 0 auto;
+}
 
 .compat-card {
   background: var(--card-bg);
@@ -123,6 +119,14 @@
   margin: 0 auto;
 }
 
-@media (max-width: 680px) {
+@media (max-width: 1024px) {
+  .components-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 760px) {
+  .components-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 480px) {
   .components-grid { grid-template-columns: 1fr; }
 }

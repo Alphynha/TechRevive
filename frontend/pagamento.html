@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pagamento — TechRevive</title>
+  <meta name="description" content="Checkout simulado do marketplace da TechRevive." />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/pagamento.css" />
+</head>
+
+<body class="pag-body">
+
+  <main class="pag-card" aria-label="Pagamento">
+
+    <header class="pag-header">
+      <h1>Finalizar compra</h1>
+      <p class="pag-aviso">Pagamento simulado — nenhum dado é cobrado ou armazenado.</p>
+    </header>
+
+    <div class="pag-resumo" id="pag-resumo">
+      <span class="pag-resumo-item">Carregando item…</span>
+    </div>
+
+    <form id="pag-form" novalidate>
+      <div class="pag-group">
+        <label for="pag-nome">Nome no cartão</label>
+        <input type="text" id="pag-nome" name="nome" autocomplete="off" placeholder="Como está no cartão" required />
+      </div>
+
+      <div class="pag-group">
+        <label for="pag-numero">Número do cartão</label>
+        <input type="text" id="pag-numero" name="numero" inputmode="numeric" maxlength="19"
+          autocomplete="off" placeholder="0000 0000 0000 0000" required />
+      </div>
+
+      <div class="pag-row">
+        <div class="pag-group">
+          <label for="pag-validade">Validade</label>
+          <input type="text" id="pag-validade" name="validade" inputmode="numeric" maxlength="5"
+            autocomplete="off" placeholder="MM/AA" required />
+        </div>
+        <div class="pag-group">
+          <label for="pag-cvv">CVV</label>
+          <input type="text" id="pag-cvv" name="cvv" inputmode="numeric" maxlength="4"
+            autocomplete="off" placeholder="123" required />
+        </div>
+      </div>
+
+      <button type="submit" class="pag-btn" id="pag-btn" disabled>Pagar</button>
+      <p class="pag-nota">Preencha todos os campos para liberar o pagamento.</p>
+    </form>
+
+    <div class="pag-sucesso" id="pag-sucesso" hidden>
+      <div class="pag-check" aria-hidden="true">✓</div>
+      <h2>Pagamento aprovado!</h2>
+      <p>Esta guia será fechada em instantes…</p>
+    </div>
+
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/pagamento.js"></script>
+
+</body>
+
+</html>

@@ -1,119 +1,45 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Componentes — TechRevive</title>
-  <meta name="description" content="Conheça os componentes essenciais do seu notebook e entenda como cada um influencia no desempenho." />
+  <meta name="description"
+    content="Conheça os componentes essenciais do seu notebook e entenda como cada um influencia no desempenho." />
   <link rel="stylesheet" href="css/global.css" />
   <link rel="stylesheet" href="css/componentes.css" />
 </head>
+
 <body>
 
-<header class="header">
-  <a href="index.html" class="logo" aria-label="TechRevive — Página inicial">
-    <div class="logo-icon" aria-hidden="true">
-      <svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-        <rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>
-      </svg>
+  <main class="page">
+
+    <div class="page-title">
+      <h1>O Coração da Máquina</h1>
+      <p>Conheça os componentes essenciais do seu notebook e entenda como cada um influencia no desempenho.</p>
     </div>
-    TechRevive
-  </a>
-  <nav aria-label="Navegação principal">
-    <ul class="nav">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="componentes.html" aria-current="page">Componentes</a></li>
-      <li><a href="tutoriais.html">Tutoriais</a></li>
-      <li><a href="comprar-vender.html">Comprar/Vender</a></li>
-      <li><a href="sobre.html">Sobre</a></li>
-    </ul>
-  </nav>
-</header>
 
-<main class="page">
+    <section class="components-section" aria-label="Catálogo de componentes">
+      <div class="components-grid" aria-live="polite"></div>
+    </section>
 
-  <div class="page-title">
-    <h1>O Coração da Máquina</h1>
-    <p>Conheça os componentes essenciais do seu notebook e entenda como cada um influencia no desempenho.</p>
-  </div>
-
-  <section class="components-section" aria-label="Catálogo de componentes">
-    <div class="components-grid">
-
-      <article class="comp-card" id="card-ssd">
-        <div class="comp-img-wrap">
-          <img src="img/ssd.jpg" alt="SSD NVMe Samsung instalado em placa-mãe" />
-          <div class="comp-badge" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><rect x="2" y="8" width="20" height="8" rx="2"/><line x1="6" y1="12" x2="6" y2="12" stroke-width="3"/><line x1="10" y1="12" x2="10" y2="12" stroke-width="3"/></svg>
-          </div>
+    <aside class="compat-section" aria-label="Dica de compatibilidade">
+      <div class="compat-wrap">
+        <div class="compat-card">
+          <h2>Compatibilidade é Fundamental</h2>
+          <p>Antes de comprar qualquer componente, verifique o manual do seu notebook ou use ferramentas como CPU-Z para
+            identificar especificações compatíveis. Nem toda RAM ou SSD serve para todos os modelos.</p>
         </div>
-        <div class="comp-body">
-          <h2>SSD (Solid State Drive)</h2>
-          <p>Armazenamento ultrarrápido que substitui o HD tradicional. Reduz o tempo de boot de minutos para segundos.</p>
-          <p class="comp-specs">Capacidades: 120GB, 240GB, 480GB, 1TB &nbsp;|&nbsp; Interfaces: SATA, M.2, NVMe</p>
-        </div>
-      </article>
-
-      <article class="comp-card" id="card-ram">
-        <div class="comp-img-wrap">
-          <img src="img/ram.jpg" alt="Pentes de memória RAM HyperX e G.Skill sobre fundo branco" />
-          <div class="comp-badge" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/><line x1="2" y1="15" x2="22" y2="15"/><line x1="7" y1="5" x2="7" y2="19"/><line x1="12" y1="5" x2="12" y2="19"/><line x1="17" y1="5" x2="17" y2="19"/></svg>
-          </div>
-        </div>
-        <div class="comp-body">
-          <h2>Memória RAM</h2>
-          <p>Permite executar mais programas simultaneamente. 8GB é o mínimo recomendado hoje em dia.</p>
-          <p class="comp-specs">Tipos: DDR3, DDR4, DDR5 &nbsp;|&nbsp; Capacidades: 4GB, 8GB, 16GB, 32GB</p>
-        </div>
-      </article>
-
-      <article class="comp-card" id="card-cpu">
-        <div class="comp-img-wrap">
-          <img src="img/cpu.jpg" alt="Placa-mãe ASRock com socket de processador exposto" />
-          <div class="comp-badge" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="8" y="8" width="8" height="8"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="15" x2="4" y2="15"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="15" x2="23" y2="15"/></svg>
-          </div>
-        </div>
-        <div class="comp-body">
-          <h2>Processador (CPU)</h2>
-          <p>O cérebro do computador. Difícil de trocar em notebooks, mas conhecer o seu modelo ajuda a entender limitações.</p>
-          <p class="comp-specs">Marcas: Intel (i3, i5, i7, i9) &nbsp;|&nbsp; AMD (Ryzen 3, 5, 7, 9)</p>
-        </div>
-      </article>
-
-      <article class="comp-card" id="card-cooling">
-        <div class="comp-img-wrap">
-          <img src="img/cooling.jpg" alt="Ventoinha de notebook com acúmulo de poeira visível" />
-          <div class="comp-badge" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2 2 0 1 1 19.73 11H12m0 4a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></svg>
-          </div>
-        </div>
-        <div class="comp-body">
-          <h2>Sistema de Resfriamento</h2>
-          <p>Ventoinhas e dissipadores mantêm a temperatura ideal. Limpeza periódica evita superaquecimento.</p>
-          <p class="comp-specs">Manutenção: Limpeza a cada 6 meses &nbsp;|&nbsp; Pasta térmica: Trocar anualmente</p>
-        </div>
-      </article>
-
-    </div>
-  </section>
-
-  <aside class="compat-section" aria-label="Dica de compatibilidade">
-    <div class="compat-wrap">
-      <div class="compat-card">
-        <h2>Compatibilidade é Fundamental</h2>
-        <p>Antes de comprar qualquer componente, verifique o manual do seu notebook ou use ferramentas como CPU-Z para identificar especificações compatíveis. Nem toda RAM ou SSD serve para todos os modelos.</p>
       </div>
-    </div>
-  </aside>
+    </aside>
 
-</main>
+  </main>
 
-<footer class="footer">
-  <p><strong>TechRevive - Sustentabilidade Digital</strong></p>
-  <p>Não descarte. Evolua. © <time datetime="2026">2026</time></p>
-</footer>
+  <script src="js/api.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/componentes.js"></script>
 
 </body>
+
 </html>

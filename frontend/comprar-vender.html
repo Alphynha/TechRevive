@@ -3,41 +3,42 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Comprar/Vender — TechRevive</title>
+  <title>Marketplace — TechRevive</title>
   <meta name="description" content="Dicas essenciais para avaliar preços e evitar problemas ao comprar componentes usados ou vender seu hardware antigo." />
   <link rel="stylesheet" href="css/global.css" />
   <link rel="stylesheet" href="css/comprar-vender.css" />
 </head>
 <body>
 
-<header class="header">
-  <a href="index.html" class="logo" aria-label="TechRevive — Página inicial">
-    <div class="logo-icon" aria-hidden="true">
-      <svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-        <rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>
-      </svg>
-    </div>
-    TechRevive
-  </a>
-  <nav aria-label="Navegação principal">
-    <ul class="nav">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="componentes.html">Componentes</a></li>
-      <li><a href="tutoriais.html">Tutoriais</a></li>
-      <li><a href="comprar-vender.html" aria-current="page">Comprar/Vender</a></li>
-      <li><a href="sobre.html">Sobre</a></li>
-    </ul>
-  </nav>
-</header>
-
 <main class="page">
 
-  <div class="page-title">
-    <h1>Comprar e Vender com Segurança</h1>
-    <p>Dicas essenciais para avaliar preços e evitar problemas ao comprar componentes usados ou vender seu hardware antigo.</p>
+  <div class="page-subtitle">
+    <h1>Marketplace</h1>
+    <p>Compre e venda componentes e notebooks usados — anúncios da comunidade TechRevive.</p>
   </div>
 
+  <section class="mkt-section" aria-label="Anúncios">
+    <div class="mkt-wrap">
+
+      <form class="mkt-search" role="search" onsubmit="return false">
+        <label class="visually-hidden" for="mkt-busca">Buscar anúncio</label>
+        <span class="mkt-search-icon" aria-hidden="true">🔍</span>
+        <input type="search" id="mkt-busca"
+          placeholder="Buscar anúncio (ex.: RAM, SSD, notebook)…" autocomplete="off" />
+      </form>
+
+      <div class="mkt-filtros" id="mkt-filtros" role="group" aria-label="Filtrar por categoria"></div>
+
+      <p class="mkt-status" id="mkt-status" role="status" aria-live="polite"></p>
+
+      <div class="mkt-grid" id="mkt-lista"></div>
+
+    </div>
+  </section>
+
   <div class="section-wrap">
+
+    <h2 class="tips-heading">Dicas de compra segura</h2>
 
     <div class="tips-grid">
 
@@ -80,45 +81,12 @@
 
     </div>
 
-    <article class="card price-card" id="card-precos">
-      <div class="price-header">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
-        <h2>Comparativo de Preços (Referência 2026)</h2>
-      </div>
-      <table>
-        <thead><tr><th scope="col">Produto</th><th scope="col">Novo</th><th scope="col">Usado (OLX/Marketplace)</th><th scope="col">Economia</th></tr></thead>
-        <tbody>
-          <tr><td>SSD 240GB</td><td>R$ 180-250</td><td>R$ 100-150</td><td><span class="economy-badge">40-50%</span></td></tr>
-          <tr><td>RAM DDR4 8GB</td><td>R$ 150-200</td><td>R$ 80-120</td><td><span class="economy-badge">40-45%</span></td></tr>
-          <tr><td>Notebook i5 8ªGen</td><td>R$ 2.500+</td><td>R$ 1.200-1.800</td><td><span class="economy-badge">30-50%</span></td></tr>
-        </tbody>
-      </table>
-      <p class="table-note">* Preços aproximados baseados em mercado brasileiro. Valores podem variar por região e condição do produto.</p>
-    </article>
-
-    <article class="card where-card" id="card-onde">
-      <div class="where-header">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-        <h2>Onde Comprar e Vender</h2>
-      </div>
-      <div class="market-grid">
-        <div class="market-item"><h3>OLX</h3><p>Popular para venda entre pessoas físicas. Permite negociação direta.</p><p class="market-tip"><strong>Dica:</strong> Prefira vendedores locais para testar pessoalmente</p></div>
-        <div class="market-item"><h3>Facebook Marketplace</h3><p>Grande alcance e sistema de avaliações integrado.</p><p class="market-tip"><strong>Dica:</strong> Verifique o perfil do vendedor</p></div>
-        <div class="market-item"><h3>Mercado Livre</h3><p>Proteção ao comprador e envio facilitado. Mais caro mas mais seguro.</p><p class="market-tip"><strong>Dica:</strong> Compre de vendedores com Mercado Líder</p></div>
-        <div class="market-item"><h3>Grupos Especializados</h3><p>No Facebook e WhatsApp. Comunidade engajada de hardware.</p><p class="market-tip"><strong>Dica:</strong> Participe ativamente antes de negociar</p></div>
-        <div class="market-item"><h3>Lojas de Usados</h3><p>Garantia de 90 dias por lei. Preço um pouco maior.</p><p class="market-tip"><strong>Dica:</strong> Sempre peça nota fiscal</p></div>
-        <div class="market-item"><h3>Fóruns Técnicos</h3><p>Clube do Hardware, Adrenaline. Membros experientes.</p><p class="market-tip"><strong>Dica:</strong> Leia as regras de compra/venda</p></div>
-      </div>
-    </article>
-
   </div>
 
 </main>
 
-<footer class="footer">
-  <p><strong>TechRevive - Sustentabilidade Digital</strong></p>
-  <p>Não descarte. Evolua. © <time datetime="2026">2026</time></p>
-</footer>
-
+<script src="js/api.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/comprar-vender.js"></script>
 </body>
 </html>

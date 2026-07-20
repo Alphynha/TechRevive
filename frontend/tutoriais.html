@@ -1,158 +1,48 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Tutoriais — TechRevive</title>
-  <meta name="description" content="Passo a passo detalhado para upgrades e manutenção básica do seu notebook. Siga com calma e atenção aos detalhes." />
+  <meta name="description"
+    content="Passo a passo detalhado para upgrades e manutenção básica do seu notebook. Siga com calma e atenção aos detalhes." />
   <link rel="stylesheet" href="css/global.css" />
   <link rel="stylesheet" href="css/tutoriais.css" />
 </head>
+
 <body>
 
-<header class="header">
-  <a href="index.html" class="logo" aria-label="TechRevive — Página inicial">
-    <div class="logo-icon" aria-hidden="true">
-      <svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-        <rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>
-      </svg>
+  <main class="page">
+
+    <div class="page-subtitle">
+      <h1>Aprenda a fazer você mesmo</h1>
+      <p>Guias em vídeo para dar upgrade e manter seu notebook — no seu ritmo.</p>
     </div>
-    TechRevive
-  </a>
-  <nav aria-label="Navegação principal">
-    <ul class="nav">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="componentes.html">Componentes</a></li>
-      <li><a href="tutoriais.html" aria-current="page">Tutoriais</a></li>
-      <li><a href="comprar-vender.html">Comprar/Vender</a></li>
-      <li><a href="sobre.html">Sobre</a></li>
-    </ul>
-  </nav>
-</header>
 
-<main class="page">
+    <section class="tutorials-section" aria-label="Lista de tutoriais">
+      <div class="tutorials-wrap">
 
-  <div class="page-subtitle">
-    <h1>Tutoriais Práticos</h1>
-    <p>Passo a passo detalhado para upgrades e manutenção básica. Siga com calma e atenção aos detalhes.</p>
-  </div>
+        <form class="tut-search" role="search" onsubmit="return false">
+          <label class="visually-hidden" for="tut-busca">Buscar tutorial</label>
+          <span class="tut-search-icon" aria-hidden="true">🔍</span>
+          <input type="search" id="tut-busca"
+            placeholder="Buscar tutorial (ex.: SSD, memória, limpeza)…" autocomplete="off" />
+        </form>
 
-  <aside class="warn-section" aria-label="Aviso de segurança">
-    <div class="warn-wrap">
-      <div class="warn-box" role="note">
-        <p class="warn-title"><span aria-hidden="true">⚠</span> Atenção: Segurança em Primeiro Lugar</p>
-        <p>Sempre desligue completamente o notebook e remova a bateria antes de qualquer intervenção. Trabalhe sobre superfície antiestática. Se não se sentir confortável, procure um profissional.</p>
+        <p class="tut-status" id="tut-status" role="status" aria-live="polite"></p>
+
+        <div class="tut-grid" id="tut-lista"></div>
+
       </div>
-    </div>
-  </aside>
+    </section>
 
-  <section class="tutorials-section" aria-label="Lista de tutoriais">
-    <div class="tutorials-wrap">
+  </main>
 
-      <article class="tut-row" id="tut-limpeza">
-        <div class="tut-img-wrap">
-          <img src="img/tut-limpeza.jpg" alt="Interior de notebook com ventoinha exposta para limpeza" />
-          <div class="tut-badge" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2 2 0 1 1 19.73 11H12m0 4a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></svg>
-          </div>
-        </div>
-        <div class="tut-content">
-          <h2>Limpeza Interna do Notebook</h2>
-          <div class="tut-meta">
-            <span class="badge-easy">Fácil</span>
-            <span class="tut-time">⏱ 30-45 min</span>
-          </div>
-          <ol class="tut-steps">
-            <li class="tut-step"><span class="step-num" aria-hidden="true">1</span>Desligue e desconecte a bateria</li>
-            <li class="tut-step"><span class="step-num" aria-hidden="true">2</span>Remova a tampa traseira com cuidado</li>
-            <li class="tut-step"><span class="step-num" aria-hidden="true">3</span>Use ar comprimido ou pincel macio para remover poeira</li>
-            <li class="tut-step"><span class="step-num" aria-hidden="true">4</span>Limpe as ventoinhas com cotonete levemente úmido</li>
-            <li class="tut-step"><span class="step-num" aria-hidden="true">5</span>Remonte tudo e teste</li>
-          </ol>
-        </div>
-      </article>
+  <script src="js/api.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/tutoriais.js"></script>
 
-      <article class="tut-row" id="tut-ssd">
-        <div class="tut-img-wrap">
-          <img src="img/tut-ssd.jpg" alt="Mãos instalando SSD Samsung em notebook aberto com chave de fenda" />
-          <div class="tut-badge" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><rect x="2" y="8" width="20" height="8" rx="2"/><line x1="6" y1="12" x2="6" y2="12" stroke-width="3"/><line x1="10" y1="12" x2="10" y2="12" stroke-width="3"/></svg>
-          </div>
-        </div>
-        <div class="tut-content">
-          <h2>Trocar HD por SSD</h2>
-          <div class="tut-meta">
-            <span class="badge-inter">Intermediário</span>
-            <span class="tut-time">⏱ 60 min</span>
-          </div>
-          <ol class="tut-steps">
-            <li class="tut-step"><span class="step-num" aria-hidden="true">1</span>Faça backup completo dos seus dados</li>
-            <li class="tut-step"><span class="step-num" aria-hidden="true">2</span>Clone o HD para o SSD usando software gratuito (Macrium Reflect, Clonezilla)</li>
-            <li class="tut-step"><span class="step-num" aria-hidden="true">3</span>Desligue e remova a bateria</li>
-            <li class="tut-step"><span class="step-num" aria-hidden="true">4</span>Localize o compartimento do HD (geralmente com ícone)</li>
-            <li class="tut-step"><span class="step-num" aria-hidden="true">5</span>Substitua o HD pelo SSD, mantendo os parafusos seguros</li>
-            <li class="tut-step"><span class="step-num" aria-hidden="true">6</span>Ligue e verifique se o sistema inicializa corretamente</li>
-          </ol>
-        </div>
-      </article>
-
-      <article class="tut-row" id="tut-ram">
-        <div class="tut-img-wrap">
-          <img src="img/tut-ram.jpg" alt="Vários pentes de memória RAM sobre mesa com teclado e mouse ao fundo" />
-          <div class="tut-badge" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0 3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg>
-          </div>
-        </div>
-        <div class="tut-content">
-          <h2>Adicionar ou Trocar Memória RAM</h2>
-          <div class="tut-meta">
-            <span class="badge-easy">Fácil</span>
-            <span class="tut-time">⏱ 15-20 min</span>
-          </div>
-          <ol class="tut-steps">
-            <li class="tut-step"><span class="step-num" aria-hidden="true">1</span>Verifique qual tipo de RAM seu notebook aceita (DDR3/DDR4/DDR5)</li>
-            <li class="tut-step"><span class="step-num" aria-hidden="true">2</span>Desligue e remova a bateria</li>
-            <li class="tut-step"><span class="step-num" aria-hidden="true">3</span>Abra o compartimento de memória</li>
-            <li class="tut-step"><span class="step-num" aria-hidden="true">4</span>Pressione as travas laterais do pente de RAM</li>
-            <li class="tut-step"><span class="step-num" aria-hidden="true">5</span>Insira o novo pente em ângulo de 45° até encaixar</li>
-            <li class="tut-step"><span class="step-num" aria-hidden="true">6</span>Pressione até as travas travarem automaticamente</li>
-            <li class="tut-step"><span class="step-num" aria-hidden="true">7</span>Ligue e verifique no sistema se a RAM foi reconhecida</li>
-          </ol>
-        </div>
-      </article>
-
-    </div>
-  </section>
-
-  <section class="tools-section" aria-labelledby="tools-titulo">
-    <div class="tools-wrap">
-      <div class="tools-card">
-        <h2 id="tools-titulo">Ferramentas Necessárias</h2>
-        <ul class="tools-grid">
-          <li class="tool-item"><div class="tool-icon" aria-hidden="true">🔧</div><span>Kit de chaves Phillips</span></li>
-          <li class="tool-item"><div class="tool-icon" aria-hidden="true">💨</div><span>Ar comprimido</span></li>
-          <li class="tool-item"><div class="tool-icon" aria-hidden="true">🧤</div><span>Pulseira antiestática</span></li>
-          <li class="tool-item"><div class="tool-icon" aria-hidden="true">🔦</div><span>Lanterna</span></li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-</main>
-
-<footer class="footer">
-  <p><strong>TechRevive - Sustentabilidade Digital</strong></p>
-  <p>Não descarte. Evolua. © <time datetime="2026">2026</time></p>
-</footer>
-
-<style>
-  .visually-hidden {
-    position: absolute; width: 1px; height: 1px;
-    padding: 0; margin: -1px; overflow: hidden;
-    clip: rect(0,0,0,0); white-space: nowrap; border: 0;
-  }
-  .tut-steps { list-style: none; }
-  .tools-grid { list-style: none; }
-</style>
 </body>
+
 </html>
